@@ -38,4 +38,5 @@
 - LobeHub ✅ 已完成（2026-11-09）：市场自动抓取入库后 `lhm skill claim kelegele-agentsmd-skill` 认领 + CLI 推 v1.5.2；卡片 https://lobehub.com/skills/kelegele-agentsmd-skill 。README 安装链接已改为该 URL（随下次发版进包）。无「新建技能」网页入口，/publish 不存在
 - ClawHub v1.5.2 提交后偶发需人工复核：过审后卡片 latest 应显示 1.5.2（双语 description），未切换则查 /dashboard 扫描状态
 - Hermes PR #151512 有结果后：登记 merge 或被拒原因；被拒则评估改投（如社区推广渠道）
+- 小红书 SkillHub v1.6.1 已发布（2026-12-24，审核已通过）：网页端手动上传（CLI 更新渠道对已有 ID 一律 SUBMIT_REJECTED）；流程教训与包结构见 `docs/release/2026-12-24-skillhub-1.6.1.md`。仓库侧已同步升 1.6.1（frontmatter/CHANGELOG）；GitHub release 与 ClawHub/LobeHub 市场同步待定
 - 后续版本发布时：ClawHub（clawhub skill publish）、LobeHub（lhm skill publish，创建后可用）、skills.sh（随 GitHub 自动）三处随 CHANGELOG 同步升级
